@@ -4,6 +4,8 @@
 
 **Tradução por [@GuhClemente](https://youtube.com/@GuhClemente)**
 
+**Discord:** [Guh and Friends](https://discord.gg/rUDHaXDTPD), para falar das traduções, e [Karamelo Emu](https://discord.gg/tXKCvvybWq), para o emulador.
+
 ## Baixar
 
 | O que é | Download | Tamanho |
