@@ -41,8 +41,8 @@ O patch para a UNDUB é o mais recente.
 
 ## O que já foi testado
 
-- **Patch da UNDUB:** aplicado na ISO indicada acima, sem erros.
-- **Falta:** conferir de novo o patch da versão americana.
+- **Os dois patches:** aplicados nas ISOs indicadas acima, sem erros.
+- **Falta:** jogar as duas versões do começo ao fim.
 
 Encontrou um erro? [Conte aqui](https://github.com/GuhClemente/The-3rd-Birthday-PSP-PTBR/issues), de preferência com uma foto da tela.
 
