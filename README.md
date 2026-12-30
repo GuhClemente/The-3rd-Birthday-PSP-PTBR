@@ -23,7 +23,7 @@
 - Menus e tutoriais
 - Mensagens das missões
 
-Há relato de que o desafio de escapar dos Reapers sem se ferir (episódio 1, capítulo 3) não completa. Ainda está em investigação.
+Há relato de que o desafio de escapar dos Reapers sem se ferir (episódio 1, capítulo 3) não completa. Comparamos o jogo original com o traduzido, nas duas versões: a tradução só muda textos, fonte e índice de arquivos, e não achamos nada nela que explique isso. Falta reproduzir jogando. Se acontecer com você, [conte aqui](https://github.com/GuhClemente/The-3rd-Birthday-PSP-PTBR/issues) qual versão usa e se joga no PSP ou em emulador.
 
 ## Como instalar
 
