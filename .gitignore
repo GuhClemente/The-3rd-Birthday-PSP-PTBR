@@ -1,0 +1,13 @@
+*.iso
+*.cso
+*.chd
+*.bin
+*.cue
+*.rom
+*.md
+!README.md
+*.sfc
+*.smc
+*.sav
+.env*
+pacotes/
