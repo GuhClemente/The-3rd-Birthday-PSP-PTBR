@@ -61,6 +61,7 @@ Todas as traduções estão na [central de jogos em português](https://github.c
 - Tradução: [@GuhClemente](https://youtube.com/@GuhClemente)
 - Feito em parceria com **@FrameZero-x7t**.
 - Obrigado a quem jogou e avisou das falhas: **@Sun_Ahhh** e **@mauricioSBR5897**.
+- **Esquecemos de alguém?** Se você ajudou e seu nome não está aqui, fale com a gente no [Discord](https://discord.gg/rUDHaXDTPD) ou [por aqui](https://github.com/GuhClemente/The-3rd-Birthday-PSP-PTBR/issues), que colocamos o seu crédito.
 - Projeto de fã, grátis e sem fins comerciais. *The 3rd Birthday*, suas imagens, músicas e marcas pertencem aos seus respectivos donos, que não têm ligação com este trabalho.
 
 Do mesmo autor: [Karamelo Emulador](https://karamelo-emu.com), grátis.
